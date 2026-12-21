@@ -1,0 +1,801 @@
+activity_id,incident_id,incident_type,resolution_minutes
+43461,698,Service Interruption,77.0
+58006,297,Medical Assistance,88.0
+42175,228,Equipment Issue,78.0
+6684,337,Service Interruption,10.0
+31126,538,Crowding,40.0
+56123,793,Crowding,40.0
+5449,199,Medical Assistance,63.0
+52645,248,Service Interruption,33.0
+17688,449,Equipment Issue,23.0
+28075,573,Crowding,87.0
+57131,67,Medical Assistance,86.0
+20254,232,Medical Assistance,42.0
+10604,542,Equipment Issue,24.0
+44086,64,Equipment Issue,53.0
+50378,634,Medical Assistance,72.0
+52841,426,Crowding,75.0
+36531,425,Medical Assistance,24.0
+1464,110,Equipment Issue,80.0
+46872,665,Medical Assistance,59.0
+36828,531,Service Interruption,40.0
+21442,140,Equipment Issue,82.0
+40811,68,Equipment Issue,43.0
+15369,352,Equipment Issue,39.0
+59983,356,Service Interruption,32.0
+18393,40,Crowding,18.0
+35652,31,Medical Assistance,81.0
+40192,399,Equipment Issue,61.0
+3803,209,Equipment Issue,34.0
+27862,210,Medical Assistance,6.0
+55474,79,Equipment Issue,37.0
+49607,307,Medical Assistance,47.0
+34124,642,Equipment Issue,21.0
+20013,534,Service Interruption,34.0
+15385,251,Equipment Issue,9.0
+1505,731,Service Interruption,67.0
+8944,24,Service Interruption,68.0
+13296,351,Service Interruption,58.0
+25574,396,Equipment Issue,28.0
+244,193,Crowding,81.0
+30761,66,Medical Assistance,5.0
+43622,514,Medical Assistance,78.0
+52949,369,Service Interruption,15.0
+29875,138,Equipment Issue,15.0
+18927,358,Service Interruption,68.0
+13956,212,Service Interruption,42.0
+10730,530,Equipment Issue,80.0
+31526,755,Equipment Issue,25.0
+23495,397,Equipment Issue,43.0
+45659,570,Medical Assistance,36.0
+37816,336,Crowding,13.0
+46768,410,Service Interruption,19.0
+8456,591,Crowding,51.0
+34720,673,Medical Assistance,23.0
+23254,787,Service Interruption,54.0
+15952,245,Equipment Issue,63.0
+16027,406,Medical Assistance,31.0
+58638,87,Service Interruption,9.0
+535,255,Crowding,13.0
+33256,550,Service Interruption,35.0
+33221,383,Medical Assistance,43.0
+33302,605,Service Interruption,62.0
+7355,121,Equipment Issue,74.0
+33939,175,Medical Assistance,17.0
+55715,773,Medical Assistance,56.0
+46139,169,Medical Assistance,17.0
+48372,312,Equipment Issue,82.0
+38978,50,Service Interruption,39.0
+38396,97,Equipment Issue,15.0
+1176,156,Crowding,52.0
+34696,240,Service Interruption,71.0
+640,494,Equipment Issue,56.0
+12055,594,Medical Assistance,44.0
+13550,668,Crowding,15.0
+45363,34,Medical Assistance,86.0
+6738,32,Crowding,65.0
+973,598,Crowding,23.0
+57832,735,Service Interruption,88.0
+5980,329,Service Interruption,45.0
+20776,381,Crowding,83.0
+45902,211,Equipment Issue,16.0
+43709,432,Medical Assistance,13.0
+24605,465,Service Interruption,12.0
+46100,73,Medical Assistance,53.0
+41729,78,Service Interruption,69.0
+11565,714,Crowding,28.0
+27234,515,Service Interruption,62.0
+48889,405,Service Interruption,67.0
+36391,600,Service Interruption,86.0
+56683,758,Medical Assistance,82.0
+31878,483,Equipment Issue,38.0
+15417,353,Equipment Issue,15.0
+49455,343,Medical Assistance,65.0
+50273,330,Equipment Issue,10.0
+36717,361,Equipment Issue,10.0
+13102,666,Service Interruption,28.0
+9673,310,Medical Assistance,79.0
+59597,261,Service Interruption,15.0
+5962,614,Service Interruption,60.0
+38748,213,Service Interruption,86.0
+55001,508,Crowding,87.0
+29032,55,UnKnown,26.0
+50952,757,Medical Assistance,20.0
+37581,395,Crowding,26.0
+14150,260,Crowding,48.0
+54237,496,Service Interruption,47.0
+5652,98,Medical Assistance,23.0
+12091,427,Crowding,48.0
+29728,77,Equipment Issue,35.0
+40380,205,Crowding,24.0
+49590,626,Service Interruption,86.0
+21512,771,Service Interruption,74.0
+18463,214,Medical Assistance,32.0
+58933,440,Equipment Issue,45.0
+59595,429,Equipment Issue,28.0
+43490,632,Medical Assistance,85.0
+39744,85,Equipment Issue,83.0
+32524,11,Service Interruption,19.0
+42859,728,Medical Assistance,88.0
+56885,111,Equipment Issue,62.0
+42464,286,Service Interruption,37.0
+58715,484,Medical Assistance,19.0
+54866,657,Crowding,27.0
+56124,468,Crowding,34.0
+10507,320,Medical Assistance,87.0
+37748,539,Medical Assistance,89.0
+6940,119,Equipment Issue,53.0
+58348,708,Crowding,22.0
+45875,216,Service Interruption,46.0
+48313,30,Equipment Issue,33.0
+36017,722,Crowding,20.0
+30226,364,Crowding,40.0
+5085,762,Crowding,25.0
+42768,300,Service Interruption,68.0
+23048,82,Service Interruption,15.0
+32629,726,Crowding,89.0
+51942,454,Crowding,47.0
+15483,549,Equipment Issue,25.0
+51412,693,Medical Assistance,84.0
+20977,384,Crowding,29.0
+59046,651,Service Interruption,15.0
+18044,413,Equipment Issue,76.0
+41895,276,Crowding,52.0
+19003,200,Service Interruption,15.0
+53452,599,Equipment Issue,55.0
+31624,282,Medical Assistance,5.0
+50095,8,Crowding,83.0
+14977,712,Service Interruption,11.0
+12700,102,Medical Assistance,48.0
+7181,328,Service Interruption,19.0
+3330,236,Medical Assistance,39.0
+44467,730,Crowding,46.0
+30722,487,Medical Assistance,80.0
+13622,3,Crowding,10.0
+33769,797,Medical Assistance,63.0
+48440,587,Service Interruption,16.0
+10272,524,Medical Assistance,44.0
+15871,669,Equipment Issue,42.0
+12922,674,Crowding,52.0
+24774,753,Crowding,78.0
+13408,751,Service Interruption,54.0
+14796,517,Service Interruption,58.0
+37147,788,Equipment Issue,79.0
+56023,638,Service Interruption,64.0
+32829,445,Service Interruption,76.0
+19217,333,Medical Assistance,77.0
+2303,292,Service Interruption,31.0
+23089,742,Service Interruption,52.0
+32507,80,Equipment Issue,80.0
+42340,149,Crowding,9.0
+58778,437,Crowding,60.0
+29179,526,Service Interruption,12.0
+9835,324,Service Interruption,71.0
+46920,653,Equipment Issue,32.0
+7396,448,Equipment Issue,48.0
+12205,291,Crowding,12.0
+50663,134,Crowding,68.0
+17652,607,Crowding,83.0
+18123,219,Medical Assistance,30.0
+33735,488,Medical Assistance,35.0
+15555,56,Equipment Issue,70.0
+2659,548,Medical Assistance,60.0
+54441,612,Equipment Issue,63.0
+15566,389,Service Interruption,78.0
+28647,560,Crowding,70.0
+14303,378,Medical Assistance,22.0
+59191,727,Equipment Issue,49.0
+55488,681,Medical Assistance,52.0
+55245,382,Equipment Issue,29.0
+42944,61,Service Interruption,30.0
+5707,581,Medical Assistance,62.0
+34072,645,Medical Assistance,20.0
+3921,197,Crowding,24.0
+6406,327,Service Interruption,50.0
+7768,446,Service Interruption,12.0
+4475,537,Crowding,8.0
+32569,627,Crowding,30.0
+55973,345,Service Interruption,9.0
+6998,266,Service Interruption,79.0
+33594,301,Equipment Issue,25.0
+12429,91,Medical Assistance,16.0
+34391,293,Equipment Issue,66.0
+53742,182,Service Interruption,10.0
+29165,412,Crowding,75.0
+14534,368,Crowding,9.0
+42614,418,Medical Assistance,20.0
+819,159,Equipment Issue,9.0
+36564,70,Service Interruption,41.0
+52114,287,Medical Assistance,61.0
+8890,132,Service Interruption,46.0
+50015,45,Medical Assistance,8.0
+25195,71,Service Interruption,15.0
+4133,635,Crowding,25.0
+25017,636,Crowding,72.0
+42881,533,Equipment Issue,48.0
+10148,536,Service Interruption,17.0
+8553,136,Medical Assistance,43.0
+53134,83,Crowding,31.0
+2598,166,Equipment Issue,39.0
+45545,165,Service Interruption,45.0
+31637,29,Medical Assistance,79.0
+14701,631,Crowding,49.0
+17910,194,Service Interruption,71.0
+36433,706,Equipment Issue,85.0
+55259,659,Service Interruption,19.0
+12655,137,Equipment Issue,56.0
+42877,555,Medical Assistance,35.0
+15120,315,Crowding,27.0
+15315,141,Medical Assistance,68.0
+18539,583,Crowding,77.0
+40089,7,Medical Assistance,7.0
+11972,529,Medical Assistance,39.0
+42672,463,Service Interruption,33.0
+8888,334,Crowding,87.0
+25774,74,Crowding,72.0
+15285,650,Equipment Issue,68.0
+52652,267,Medical Assistance,38.0
+57,146,Equipment Issue,38.0
+53231,720,Medical Assistance,54.0
+48995,235,Medical Assistance,36.0
+34660,221,Equipment Issue,74.0
+8401,672,Medical Assistance,42.0
+57143,444,Equipment Issue,5.0
+22084,133,Medical Assistance,8.0
+13782,696,Equipment Issue,48.0
+7662,303,Medical Assistance,35.0
+1532,441,Equipment Issue,25.0
+10215,756,Crowding,43.0
+16920,430,Crowding,29.0
+27769,42,Medical Assistance,64.0
+13025,721,Equipment Issue,61.0
+2468,109,Service Interruption,66.0
+329,644,Service Interruption,48.0
+2513,57,Crowding,81.0
+18296,452,Crowding,53.0
+29372,522,Crowding,35.0
+23543,783,Crowding,61.0
+19011,25,Service Interruption,25.0
+25757,435,Crowding,72.0
+15657,585,Medical Assistance,58.0
+53195,478,Medical Assistance,26.0
+5196,52,Crowding,15.0
+21949,335,Crowding,8.0
+3040,740,Crowding,23.0
+19482,265,Equipment Issue,21.0
+12761,362,Crowding,56.0
+43968,761,Crowding,15.0
+11250,545,Service Interruption,69.0
+24670,616,UnKnown,54.0
+33194,19,UnKnown,40.0
+48531,589,Equipment Issue,7.0
+58678,596,Medical Assistance,84.0
+15998,84,Medical Assistance,13.0
+10035,62,Medical Assistance,79.0
+4759,466,Crowding,77.0
+11128,295,Medical Assistance,6.0
+45457,451,UnKnown,25.0
+55349,183,Service Interruption,50.0
+26555,317,Service Interruption,34.0
+11851,540,Crowding,59.0
+47366,224,Medical Assistance,75.0
+36528,743,Equipment Issue,33.0
+44098,580,Crowding,54.0
+46083,479,Crowding,15.0
+49535,332,Service Interruption,59.0
+22119,447,Medical Assistance,45.0
+2475,501,Equipment Issue,84.0
+45186,177,Equipment Issue,31.0
+2606,579,Equipment Issue,69.0
+49405,745,Service Interruption,59.0
+20297,164,Crowding,80.0
+12272,249,Service Interruption,13.0
+58253,523,Medical Assistance,67.0
+25599,717,Crowding,19.0
+29735,75,Medical Assistance,34.0
+19634,772,Service Interruption,40.0
+34884,520,Service Interruption,42.0
+12899,105,Equipment Issue,12.0
+19388,115,Service Interruption,40.0
+29703,569,Service Interruption,43.0
+2432,93,Service Interruption,62.0
+28763,670,Equipment Issue,57.0
+20999,90,Crowding,52.0
+4511,434,Equipment Issue,54.0
+43909,741,Crowding,67.0
+20113,750,Equipment Issue,37.0
+16209,784,Medical Assistance,52.0
+36417,500,Service Interruption,24.0
+3686,498,Crowding,44.0
+30699,12,Service Interruption,89.0
+54056,357,Medical Assistance,66.0
+16047,44,Medical Assistance,25.0
+47110,43,Medical Assistance,71.0
+7576,168,Equipment Issue,75.0
+30660,710,Medical Assistance,11.0
+40388,619,Equipment Issue,64.0
+9682,695,Equipment Issue,65.0
+52988,179,Medical Assistance,68.0
+3163,535,Medical Assistance,59.0
+39550,544,Equipment Issue,53.0
+8554,178,Crowding,48.0
+9850,558,Service Interruption,44.0
+36886,774,Service Interruption,78.0
+59886,258,Equipment Issue,55.0
+33601,363,Medical Assistance,77.0
+56202,768,Crowding,84.0
+24042,16,Service Interruption,12.0
+41824,4,Medical Assistance,55.0
+28390,339,Equipment Issue,18.0
+56778,257,Medical Assistance,24.0
+10590,532,Service Interruption,33.0
+2900,394,Service Interruption,67.0
+12033,423,Service Interruption,56.0
+51028,482,Equipment Issue,65.0
+7778,421,Medical Assistance,70.0
+11273,376,Equipment Issue,57.0
+2589,347,Service Interruption,13.0
+5758,325,Equipment Issue,22.0
+48518,671,Service Interruption,69.0
+14332,10,Crowding,32.0
+43575,250,Equipment Issue,21.0
+1029,23,Equipment Issue,87.0
+12851,222,Equipment Issue,66.0
+49177,552,Medical Assistance,60.0
+55724,697,Service Interruption,51.0
+8963,791,Medical Assistance,85.0
+58852,794,Medical Assistance,72.0
+20055,341,Medical Assistance,27.0
+5724,678,Equipment Issue,12.0
+21681,204,Service Interruption,31.0
+19695,238,Medical Assistance,34.0
+29186,94,Equipment Issue,59.0
+11715,559,Crowding,36.0
+18457,366,Equipment Issue,73.0
+48608,513,Medical Assistance,43.0
+10184,285,Crowding,79.0
+45739,185,Equipment Issue,67.0
+19709,656,Equipment Issue,11.0
+30599,621,Equipment Issue,33.0
+26216,154,Medical Assistance,17.0
+33835,76,Medical Assistance,72.0
+37667,457,Equipment Issue,60.0
+28344,502,Equipment Issue,41.0
+28817,278,Crowding,34.0
+9593,69,Medical Assistance,75.0
+21023,518,Medical Assistance,73.0
+37408,189,Crowding,26.0
+57535,272,Equipment Issue,71.0
+49992,237,Medical Assistance,21.0
+23303,89,Service Interruption,75.0
+44453,688,Service Interruption,57.0
+27454,118,Equipment Issue,86.0
+29224,126,Equipment Issue,54.0
+31602,667,Medical Assistance,8.0
+1489,290,Service Interruption,55.0
+50087,239,Medical Assistance,87.0
+41383,1,Equipment Issue,7.0
+36299,798,Equipment Issue,58.0
+46387,737,Medical Assistance,31.0
+22031,707,Medical Assistance,50.0
+32606,491,Service Interruption,20.0
+21987,279,Crowding,16.0
+45042,630,Service Interruption,11.0
+44519,117,Medical Assistance,80.0
+40639,229,Medical Assistance,61.0
+56313,571,Equipment Issue,73.0
+12163,424,Crowding,32.0
+51560,527,Medical Assistance,15.0
+15702,275,Service Interruption,24.0
+24675,319,Service Interruption,61.0
+11693,649,Service Interruption,67.0
+1233,145,Crowding,52.0
+8024,582,Service Interruption,38.0
+41276,519,Service Interruption,77.0
+46638,733,Crowding,18.0
+40656,590,Service Interruption,32.0
+45795,370,Crowding,19.0
+40853,269,Medical Assistance,38.0
+29082,572,Medical Assistance,19.0
+35363,308,Medical Assistance,43.0
+34327,311,Medical Assistance,49.0
+57559,744,Equipment Issue,84.0
+12567,47,Equipment Issue,21.0
+50497,350,Service Interruption,63.0
+51910,372,Equipment Issue,58.0
+7006,528,Service Interruption,56.0
+30026,262,Equipment Issue,5.0
+24153,196,Medical Assistance,22.0
+30197,622,Crowding,32.0
+16467,679,Service Interruption,77.0
+25637,108,Medical Assistance,19.0
+12468,60,Equipment Issue,87.0
+33577,604,Crowding,47.0
+31904,443,Equipment Issue,14.0
+34007,101,Equipment Issue,26.0
+51242,495,Service Interruption,43.0
+5007,725,Crowding,70.0
+14243,588,Equipment Issue,77.0
+57827,458,Crowding,61.0
+45991,180,Equipment Issue,21.0
+41074,305,Medical Assistance,71.0
+42787,433,Crowding,20.0
+20185,480,Medical Assistance,38.0
+58540,777,Service Interruption,24.0
+23920,150,Equipment Issue,8.0
+8686,125,Service Interruption,54.0
+23838,641,Service Interruption,39.0
+29517,704,Service Interruption,52.0
+4827,186,Service Interruption,71.0
+24307,546,Equipment Issue,60.0
+16672,51,Equipment Issue,88.0
+53563,625,Equipment Issue,63.0
+11860,796,Service Interruption,19.0
+25880,474,Equipment Issue,41.0
+3494,322,Service Interruption,83.0
+33279,354,Service Interruption,48.0
+44874,746,Service Interruption,16.0
+12323,143,Equipment Issue,32.0
+1813,371,Service Interruption,68.0
+31920,142,Service Interruption,41.0
+19459,400,Medical Assistance,9.0
+10460,264,Equipment Issue,77.0
+11393,321,Crowding,12.0
+52810,20,Medical Assistance,34.0
+3310,173,Medical Assistance,89.0
+46652,660,Service Interruption,49.0
+11120,313,Crowding,67.0
+24897,391,Crowding,76.0
+471,752,Medical Assistance,6.0
+16589,13,Service Interruption,71.0
+24397,408,Crowding,29.0
+3983,409,Equipment Issue,43.0
+56033,306,Service Interruption,82.0
+11427,355,Medical Assistance,23.0
+12741,26,Crowding,33.0
+35357,602,UnKnown,43.0
+35200,170,Medical Assistance,87.0
+14159,39,Equipment Issue,42.0
+49648,176,Crowding,87.0
+31642,246,Medical Assistance,56.0
+37428,299,Service Interruption,33.0
+11691,699,Crowding,82.0
+36208,417,Medical Assistance,37.0
+47536,553,Service Interruption,78.0
+5570,273,Equipment Issue,83.0
+39120,617,Medical Assistance,81.0
+55568,155,Equipment Issue,88.0
+26999,127,Equipment Issue,86.0
+765,450,Equipment Issue,55.0
+36365,576,Crowding,54.0
+50615,342,Medical Assistance,32.0
+51458,431,Equipment Issue,78.0
+16221,288,Equipment Issue,84.0
+32232,114,Equipment Issue,54.0
+11890,677,Medical Assistance,55.0
+18270,174,Service Interruption,61.0
+10534,360,Crowding,84.0
+38226,486,Service Interruption,73.0
+43818,58,Crowding,28.0
+24303,654,Equipment Issue,41.0
+26386,223,Equipment Issue,45.0
+24752,281,Equipment Issue,49.0
+54440,18,Service Interruption,25.0
+28593,128,Service Interruption,30.0
+10705,323,Service Interruption,64.0
+59256,256,Equipment Issue,79.0
+16926,543,Service Interruption,70.0
+41627,471,Crowding,39.0
+7226,603,Crowding,30.0
+13479,469,Crowding,76.0
+31737,775,Equipment Issue,78.0
+2739,191,Equipment Issue,23.0
+28619,116,Medical Assistance,37.0
+18531,709,Service Interruption,42.0
+21705,716,Medical Assistance,61.0
+32818,507,Equipment Issue,37.0
+24797,95,Crowding,52.0
+18155,181,Crowding,49.0
+25893,302,Crowding,84.0
+37173,586,Crowding,89.0
+19809,595,Medical Assistance,76.0
+31279,609,Service Interruption,23.0
+28331,764,Medical Assistance,30.0
+4616,715,Service Interruption,61.0
+33422,683,Medical Assistance,14.0
+27248,6,Service Interruption,17.0
+15313,792,Crowding,70.0
+10333,46,Service Interruption,72.0
+25448,732,Service Interruption,81.0
+54926,158,Medical Assistance,78.0
+39333,610,Crowding,24.0
+55983,172,Medical Assistance,67.0
+28993,17,Medical Assistance,8.0
+14019,512,Medical Assistance,86.0
+57757,49,Service Interruption,61.0
+17091,781,Medical Assistance,86.0
+19786,516,Service Interruption,14.0
+1948,763,Crowding,58.0
+8874,481,Medical Assistance,17.0
+43678,284,Service Interruption,11.0
+11317,661,Crowding,41.0
+49190,226,Medical Assistance,59.0
+58963,27,Medical Assistance,89.0
+41377,637,Service Interruption,73.0
+42802,438,Medical Assistance,77.0
+2597,365,Medical Assistance,11.0
+54315,230,Crowding,51.0
+26560,38,Equipment Issue,59.0
+5630,776,Crowding,81.0
+10628,375,Equipment Issue,27.0
+16778,470,Medical Assistance,69.0
+43914,778,Equipment Issue,48.0
+10353,689,Crowding,36.0
+55130,597,Crowding,69.0
+27334,195,Service Interruption,84.0
+25771,691,Service Interruption,44.0
+5949,767,Crowding,26.0
+34075,504,Service Interruption,67.0
+45993,780,Equipment Issue,51.0
+42363,676,Equipment Issue,70.0
+42654,779,Service Interruption,45.0
+29034,163,Service Interruption,59.0
+48274,663,Medical Assistance,44.0
+1900,153,Equipment Issue,59.0
+35245,738,Equipment Issue,15.0
+42827,577,Equipment Issue,76.0
+11525,618,Service Interruption,6.0
+52623,112,Equipment Issue,89.0
+24281,227,Equipment Issue,60.0
+45026,568,Equipment Issue,16.0
+32854,104,Medical Assistance,38.0
+19075,422,Service Interruption,80.0
+3668,420,Crowding,47.0
+4712,120,Crowding,55.0
+41995,54,Crowding,48.0
+699,152,Medical Assistance,77.0
+14417,404,Service Interruption,20.0
+28418,760,Service Interruption,85.0
+47685,208,Service Interruption,40.0
+12218,684,Medical Assistance,45.0
+16891,624,Medical Assistance,64.0
+15150,9,Medical Assistance,14.0
+43295,658,Medical Assistance,33.0
+56062,37,Medical Assistance,8.0
+22085,453,Equipment Issue,26.0
+11060,254,Crowding,42.0
+18388,304,Crowding,8.0
+2637,611,Medical Assistance,25.0
+29837,584,Equipment Issue,88.0
+11870,592,Equipment Issue,10.0
+37889,263,Crowding,56.0
+42772,298,Equipment Issue,47.0
+19455,415,Medical Assistance,25.0
+47652,151,Medical Assistance,25.0
+25907,680,Medical Assistance,54.0
+7739,719,Crowding,16.0
+14158,551,Equipment Issue,88.0
+5072,489,Crowding,39.0
+50343,148,Service Interruption,58.0
+35649,147,Service Interruption,77.0
+18168,749,Crowding,79.0
+56312,606,Crowding,48.0
+15497,349,Equipment Issue,80.0
+42098,464,Service Interruption,60.0
+20830,326,Service Interruption,60.0
+59344,187,Service Interruption,70.0
+8920,124,Equipment Issue,17.0
+55493,690,Service Interruption,81.0
+58977,144,Medical Assistance,58.0
+34749,786,Service Interruption,27.0
+33644,198,Equipment Issue,15.0
+52650,280,Service Interruption,79.0
+21867,294,Medical Assistance,86.0
+45712,401,Crowding,9.0
+34877,123,Service Interruption,76.0
+9574,184,Crowding,32.0
+44840,203,Service Interruption,51.0
+59335,439,Crowding,67.0
+30705,247,Medical Assistance,18.0
+40223,416,Medical Assistance,68.0
+19945,718,Equipment Issue,42.0
+18164,130,Crowding,29.0
+25888,403,Crowding,83.0
+51631,639,Service Interruption,47.0
+7979,629,Equipment Issue,73.0
+26078,734,Crowding,10.0
+52870,220,Crowding,14.0
+36235,736,Service Interruption,28.0
+46568,799,Service Interruption,45.0
+54463,739,Equipment Issue,83.0
+57026,769,Service Interruption,41.0
+14428,623,Service Interruption,48.0
+44390,387,Service Interruption,33.0
+57106,782,Medical Assistance,35.0
+25423,510,Crowding,85.0
+11778,268,Medical Assistance,43.0
+15963,442,Equipment Issue,82.0
+33029,497,Service Interruption,25.0
+22550,113,Equipment Issue,44.0
+46345,233,Service Interruption,8.0
+33977,705,Crowding,24.0
+46115,608,Medical Assistance,44.0
+15729,374,Crowding,39.0
+26431,234,Service Interruption,78.0
+51760,652,Equipment Issue,80.0
+7891,318,Service Interruption,74.0
+24035,411,Service Interruption,5.0
+26456,724,Crowding,85.0
+26862,359,Crowding,6.0
+32154,259,Service Interruption,12.0
+57157,628,Crowding,60.0
+54392,633,Crowding,31.0
+21002,283,Medical Assistance,45.0
+58116,377,Equipment Issue,80.0
+35634,385,Equipment Issue,67.0
+1863,225,Crowding,67.0
+18638,766,Medical Assistance,43.0
+13571,790,Service Interruption,54.0
+11170,473,Medical Assistance,33.0
+51318,348,Equipment Issue,48.0
+13068,506,Crowding,21.0
+28815,640,Service Interruption,81.0
+40818,795,Equipment Issue,38.0
+19134,747,Crowding,84.0
+43402,729,Crowding,31.0
+48717,620,Service Interruption,5.0
+37805,692,Service Interruption,52.0
+2017,646,Crowding,38.0
+16747,685,Service Interruption,73.0
+43932,557,Equipment Issue,12.0
+2356,578,Equipment Issue,55.0
+14901,86,Crowding,85.0
+49523,243,Medical Assistance,29.0
+41719,160,Service Interruption,63.0
+50217,525,Equipment Issue,20.0
+10348,36,Equipment Issue,80.0
+27991,541,Equipment Issue,30.0
+55237,171,Equipment Issue,61.0
+36334,655,Equipment Issue,21.0
+6063,694,Crowding,7.0
+38796,686,Crowding,60.0
+55075,759,Service Interruption,89.0
+22279,96,Crowding,67.0
+34691,564,Medical Assistance,45.0
+6435,241,Medical Assistance,23.0
+39301,575,Medical Assistance,15.0
+52674,461,Medical Assistance,43.0
+10057,554,Service Interruption,80.0
+16679,711,Equipment Issue,45.0
+37951,207,Equipment Issue,61.0
+51103,393,Medical Assistance,45.0
+233,398,Medical Assistance,63.0
+19688,765,Equipment Issue,19.0
+48223,218,Crowding,39.0
+33840,5,Service Interruption,47.0
+40311,643,Medical Assistance,18.0
+25775,723,Equipment Issue,31.0
+7312,613,Crowding,37.0
+58070,547,Medical Assistance,83.0
+31218,99,Medical Assistance,39.0
+9225,574,Medical Assistance,69.0
+54792,407,Equipment Issue,42.0
+59694,503,Crowding,63.0
+10526,48,Service Interruption,47.0
+38030,33,Service Interruption,38.0
+44987,201,Service Interruption,40.0
+57273,135,Service Interruption,87.0
+5494,28,Equipment Issue,48.0
+19046,713,Equipment Issue,10.0
+57235,231,Medical Assistance,73.0
+32679,490,Crowding,77.0
+43807,379,Crowding,43.0
+59789,289,Service Interruption,81.0
+30276,419,Equipment Issue,76.0
+39896,675,Service Interruption,23.0
+14955,392,Service Interruption,45.0
+56713,593,Equipment Issue,11.0
+33174,499,Equipment Issue,68.0
+36691,139,Crowding,25.0
+23860,63,Service Interruption,20.0
+21932,472,Service Interruption,70.0
+11861,648,Medical Assistance,10.0
+55626,129,Service Interruption,51.0
+15593,785,Service Interruption,79.0
+9429,521,Equipment Issue,49.0
+26819,65,Equipment Issue,49.0
+55221,15,Service Interruption,37.0
+32207,157,Service Interruption,8.0
+25743,41,Crowding,50.0
+35117,493,Crowding,77.0
+44480,380,Crowding,50.0
+51165,188,Crowding,46.0
+5992,217,Equipment Issue,45.0
+54401,53,Equipment Issue,79.0
+59454,338,Service Interruption,83.0
+42548,296,Equipment Issue,81.0
+23708,702,Medical Assistance,74.0
+30918,252,Crowding,28.0
+42393,462,Crowding,57.0
+15565,456,Service Interruption,11.0
+8053,270,Service Interruption,85.0
+24203,202,Crowding,62.0
+24736,162,Equipment Issue,16.0
+50228,556,Crowding,87.0
+3065,402,Crowding,81.0
+48322,703,Crowding,22.0
+1715,477,Crowding,53.0
+11633,106,Medical Assistance,7.0
+25939,566,Service Interruption,45.0
+51335,390,Medical Assistance,87.0
+20884,2,Crowding,49.0
+11964,754,Crowding,55.0
+31250,562,Service Interruption,53.0
+950,81,Crowding,74.0
+54695,206,Equipment Issue,42.0
+42253,35,Crowding,79.0
+54196,509,Equipment Issue,86.0
+54261,428,Service Interruption,44.0
+11200,455,Service Interruption,57.0
+30873,367,Medical Assistance,53.0
+31328,92,Medical Assistance,59.0
+55361,340,Medical Assistance,66.0
+21074,565,Crowding,86.0
+4878,346,Equipment Issue,44.0
+49746,242,Equipment Issue,85.0
+35366,14,Service Interruption,71.0
+51941,316,Service Interruption,41.0
+53543,601,Equipment Issue,83.0
+18128,388,Service Interruption,26.0
+32725,274,Equipment Issue,42.0
+1465,167,Equipment Issue,7.0
+5203,800,Service Interruption,79.0
+34644,647,Medical Assistance,7.0
+14906,485,Equipment Issue,73.0
+3743,789,Service Interruption,8.0
+17638,505,Medical Assistance,8.0
+34262,244,Service Interruption,14.0
+53494,567,Crowding,14.0
+39201,563,Service Interruption,34.0
+57109,687,Crowding,16.0
+51491,190,Equipment Issue,45.0
+15447,700,Service Interruption,12.0
+36153,476,Medical Assistance,61.0
+35991,682,Equipment Issue,6.0
+53223,511,Medical Assistance,89.0
+10921,59,Equipment Issue,30.0
+51072,475,Crowding,77.0
+5436,561,UnKnown,50.0
+21209,748,Medical Assistance,86.0
+38073,253,Crowding,17.0
+50790,22,Crowding,76.0
+16789,314,Service Interruption,64.0
+21304,460,Medical Assistance,61.0
+10210,161,Crowding,59.0
+25620,277,Crowding,58.0
+37579,192,Crowding,54.0
+27978,386,Crowding,28.0
+31730,414,Crowding,83.0
+24146,492,Crowding,6.0
+45387,344,Crowding,6.0
+6858,770,Medical Assistance,14.0
+32542,309,Equipment Issue,21.0
+28526,662,Service Interruption,10.0
+35962,131,Service Interruption,44.0
+574,664,Crowding,82.0
+44394,100,Crowding,51.0
+9331,373,Equipment Issue,78.0
+46992,88,Medical Assistance,89.0
+47759,459,Medical Assistance,60.0
+29603,331,Crowding,51.0
+37657,215,Equipment Issue,41.0
+11224,467,Equipment Issue,72.0
+26333,122,Equipment Issue,53.0
+25704,615,Equipment Issue,68.0
+34014,21,Medical Assistance,85.0
+12607,701,Service Interruption,47.0
+42524,72,Crowding,15.0
+27074,107,Medical Assistance,62.0
+16622,271,Equipment Issue,71.0
+29137,436,Equipment Issue,34.0
+5075,103,Service Interruption,34.0

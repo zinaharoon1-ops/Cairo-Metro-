@@ -1,0 +1,85 @@
+station_id,station_ar,station_en,is_interchange
+1,حلوان,Helwan,False
+2,عين حلوان,Ain Helwan,False
+3,جامعة حلوان,Helwan University,False
+4,وادي حوف,Wadi Hof,False
+5,حدائق حلوان,Hadayek Helwan,False
+6,المعصرة,El Maasara,False
+7,طرة الأسمنت,Tora El Asmant,False
+8,كوتسيكا,Kotsika,False
+9,طرة البلد,Tora El Balad,False
+10,ثكنات المعادي,Maadi Barracks,False
+11,المعادي,Maadi,False
+12,حدائق المعادي,Hadayek El Maadi,False
+13,دار السلام,Dar El Salam,False
+14,الزهراء,El Zahraa,False
+15,مار جرجس,Mar Girgis,False
+16,الملك الصالح,El Malek El Saleh,False
+17,السيدة زينب,Sayeda Zeinab,False
+18,سعد زغلول,Saad Zaghloul,False
+19,السادات,Sadat,True
+20,جمال عبد الناصر,Gamal Abdel Nasser,True
+21,أحمد عرابي,Ahmed Orabi,False
+22,الشهداء,Al Shohadaa,True
+23,غمرة,Ghamra,False
+24,الدمرداش,El Demerdash,False
+25,منشية الصدر,Manshiet El Sadr,False
+26,كوبري القبة,Kobri El Qobba,False
+27,حمامات القبة,Hammamat El Qobba,False
+28,سراي القبة,Saray El Qobba,False
+29,حدائق الزيتون,Hadayek El Zeitoun,False
+30,حلمية الزيتون,Helmiet El Zeitoun,False
+31,المطرية,El Matareya,False
+32,عين شمس,Ain Shams,False
+33,عزبة النخل,Ezbet El Nakhl,False
+34,المرج,El Marg,False
+35,المرج الجديدة,New El Marg,False
+36,المنيب,El Mounib,False
+37,ساقية مكي,Sakiat Mekki,False
+38,أم المصريين,Om El Masryeen,False
+39,الجيزة,Giza,False
+40,فيصل,Faisal,False
+41,جامعة القاهرة,Cairo University,True
+42,البحوث,El Bohouth,False
+43,الدقي,Dokki,False
+44,الأوبرا,Opera,False
+45,محمد نجيب,Mohamed Naguib,False
+46,العتبة,Ataba,True
+47,مسرة,Massara,False
+48,روض الفرج,Rod El Farag,False
+49,سانت تريزا,Saint Teresa,False
+50,الخلفاوي,Khalafawy,False
+51,المظلات,El Mazallat,False
+52,كلية الزراعة,Faculty Of Agriculture,False
+53,شبرا الخيمة,Shubra El Kheima,False
+54,باب الشعرية,Bab El Shaaria,False
+55,الجيش,El Geish,False
+56,عبده باشا,Abdo Pasha,False
+57,العباسية,Abbassia,False
+58,أرض المعارض,Ard El Maared,False
+59,الإستاد,Stadium,False
+60,كلية البنات,Girls College,False
+61,الأهرام,El Ahram,False
+62,ماسبيرو,Maspero,False
+63,صفاء حجازي,Safaa Hegazy,False
+64,الكيت كات,Kit Kat,False
+65,السودان,Sudan,False
+66,إمبابة,Imbaba,False
+67,البوهي,El Bohy,False
+68,القومية العربية,El Qawmeya El Arabia,False
+69,الطريق الدائري,Ring Road,False
+70,محور روض الفرج,Rod El Farag Axis,False
+71,التوفيقية,Tawfikia,False
+72,وادي النيل,Wadi El Nile,False
+73,جامعة الدول,League Of Arab States,False
+74,بولاق الدكرور,Bolak El Dakrour,False
+75,هارون,Haroun,False
+76,هليوبوليس,Heliopolis,False
+77,ألف مسكن,Alf Maskan,False
+78,نادي الشمس,El Shams Club,False
+79,النزهة,El Nozha,False
+80,هشام بركات,Hesham Barakat,False
+81,قباء,Qobaa,False
+82,عمر بن الخطاب,Omar Ibn El Khattab,False
+83,الهايكستب,El Haykestep,False
+84,عدلي منصور,Adly Mansour,False
